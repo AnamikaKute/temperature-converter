@@ -1,0 +1,76 @@
+.outerBody {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.innerSectionBox {
+    height: 40vh;
+    display: flex;
+    width: 40%;
+    margin: 0 auto;
+    border: 3px solid teal;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.conversionBox {
+    width: 50%;
+    color: teal;
+    margin: auto;    
+}
+
+.headerOfTemperatureCoverter {
+    font-size: 20px;
+    margin-right: 80px;
+    
+}
+
+.label {
+    margin: 20px 0px 10px 0px;
+    text-align: left;
+    margin-left: 30px;
+}
+
+input {
+    padding: 5px;
+    width: 60%;
+    border: 1px solid lightgray;
+}
+
+select {
+    width: 15%;
+    border: 1px solid lightgray;
+
+    padding: 5px;
+}
+
+.buttonsSection {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.convertButton {
+    padding: 8px 30px;
+    background-color: teal;
+    color: white;
+    border-radius: 20px;
+    border: none;
+
+}
+
+.unitConverter {
+    width: 80%;
+}
+
+.outputBox {
+    color: white;
+    width: 50%;
+    background-color: teal;
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
